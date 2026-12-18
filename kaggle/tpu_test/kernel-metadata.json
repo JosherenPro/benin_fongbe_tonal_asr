@@ -1,0 +1,3 @@
+{"id": "josheren/fongbe-tpu-test", "title": "fongbe-tpu-test", "code_file": "tpu_test.py", "language": "python",
+ "kernel_type": "script", "is_private": true, "enable_gpu": false, "enable_tpu": true, "enable_internet": true,
+ "dataset_sources": [], "competition_sources": [], "kernel_sources": [], "model_sources": []}

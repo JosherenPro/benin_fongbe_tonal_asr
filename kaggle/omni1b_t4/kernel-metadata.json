@@ -1,0 +1,18 @@
+{
+  "id": "josheren/fongbe-omni1b-t4",
+  "title": "fongbe-omni1b-t4",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "josheren/fongbe-meta",
+    "josheren/omniasr-ctc-1b-v2-hf"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

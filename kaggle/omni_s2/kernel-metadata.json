@@ -1,0 +1,20 @@
+{
+  "id": "josheren/fongbe-omni-s2",
+  "title": "fongbe-omni-s2",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "josheren/fongbe-meta",
+    "josheren/omniasr-ctc-300m-v2-hf"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "josheren/fongbe-omni-s1"
+  ],
+  "model_sources": []
+}

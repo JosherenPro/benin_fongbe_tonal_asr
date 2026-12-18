@@ -1,0 +1,19 @@
+{
+  "id": "josheren/fongbe-omni-sub",
+  "title": "fongbe-omni-sub",
+  "code_file": "sub.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "josheren/fongbe-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "josheren/fongbe-omni-s2"
+  ],
+  "model_sources": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "josherenpro/fongbe-long-c3",
+  "title": "fongbe-long-c3",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["josherenpro/fongbe-meta"],
+  "competition_sources": [],
+  "kernel_sources": ["josherenpro/fongbe-long-c2"],
+  "model_sources": []
+}

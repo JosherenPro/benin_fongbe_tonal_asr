@@ -1,0 +1,19 @@
+{
+  "id": "josheren/fongbe-infer",
+  "title": "fongbe-infer",
+  "code_file": "infer.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "josheren/fongbe-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "josheren/fongbe-train"
+  ],
+  "model_sources": []
+}

@@ -1,0 +1,37 @@
+# ===== Données confidentielles de la compétition : ne jamais versionner =====
+data/
+Train_reliable.csv
+Train_uncertain.csv
+Train_religious.csv
+Test.csv
+SampleSubmission.csv
+kaggle/dataset/*
+!kaggle/dataset/.gitignore
+!kaggle/dataset/dataset-metadata.json
+
+# ===== Artefacts dérivés / reproductibles =====
+out/
+lm/
+lm_full/
+logs/
+a_soumettre/
+suivi/submission_*.csv
+*.tar
+*.wav
+*.flac
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.npz
+*.pkl
+
+# ===== Caches et divers =====
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.jupyter/
+.claude/worktrees/
+.DS_Store

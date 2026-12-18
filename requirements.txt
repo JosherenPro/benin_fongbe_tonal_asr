@@ -1,0 +1,2 @@
+# Outils officiels de scoring / pré-traitement (syllabify, normalize, score, test_score)
+rapidfuzz==3.14.5

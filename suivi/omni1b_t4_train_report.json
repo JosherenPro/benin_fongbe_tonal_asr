@@ -1,0 +1,119 @@
+{
+ "session": 1,
+ "start_step": 0,
+ "end_step": 1500,
+ "finished": true,
+ "hours": 3.92,
+ "best": {
+  "score": 0.2486,
+  "step": 1500
+ },
+ "history": [
+  {
+   "step": 500,
+   "lr": 4.2469799308849614e-05,
+   "loss": 0.8432710690796376,
+   "reliable": {
+    "score": 0.482,
+    "TSER": 0.5441,
+    "TER_cond": 0.3372,
+    "SER_sans_tons": 0.3035,
+    "n": 302
+   },
+   "religious": {
+    "score": 0.3904,
+    "TSER": 0.4231,
+    "TER_cond": 0.3143,
+    "SER_sans_tons": 0.1613,
+    "n": 301
+   },
+   "uncertain": {
+    "score": 0.48,
+    "TSER": 0.5334,
+    "TER_cond": 0.3552,
+    "SER_sans_tons": 0.2685,
+    "n": 300
+   }
+  },
+  {
+   "step": 1000,
+   "lr": 1.6494085615060233e-05,
+   "loss": 0.7535422956943512,
+   "reliable": {
+    "score": 0.2893,
+    "TSER": 0.3484,
+    "TER_cond": 0.1513,
+    "SER_sans_tons": 0.23,
+    "n": 302
+   },
+   "religious": {
+    "score": 0.1855,
+    "TSER": 0.2119,
+    "TER_cond": 0.124,
+    "SER_sans_tons": 0.1011,
+    "n": 301
+   },
+   "uncertain": {
+    "score": 0.3168,
+    "TSER": 0.372,
+    "TER_cond": 0.1879,
+    "SER_sans_tons": 0.2232,
+    "n": 300
+   }
+  },
+  {
+   "step": 1500,
+   "lr": 2.0000000000000003e-06,
+   "loss": 0.6624270521104336,
+   "reliable": {
+    "score": 0.2486,
+    "TSER": 0.3049,
+    "TER_cond": 0.1174,
+    "SER_sans_tons": 0.2111,
+    "n": 302
+   },
+   "religious": {
+    "score": 0.1493,
+    "TSER": 0.1733,
+    "TER_cond": 0.0935,
+    "SER_sans_tons": 0.0888,
+    "n": 301
+   },
+   "uncertain": {
+    "score": 0.2901,
+    "TSER": 0.343,
+    "TER_cond": 0.1668,
+    "SER_sans_tons": 0.209,
+    "n": 300
+   }
+  }
+ ],
+ "train_hours": {
+  "reliable": 100.6,
+  "religious": 37.0,
+  "uncertain": 84.6
+ },
+ "final": {
+  "reliable": {
+   "score": 0.2525,
+   "TSER": 0.309,
+   "TER_cond": 0.1206,
+   "SER_sans_tons": 0.2126,
+   "n": 2390
+  },
+  "religious": {
+   "score": 0.1459,
+   "TSER": 0.1686,
+   "TER_cond": 0.093,
+   "SER_sans_tons": 0.0841,
+   "n": 1194
+  },
+  "uncertain": {
+   "score": 0.2908,
+   "TSER": 0.3426,
+   "TER_cond": 0.1698,
+   "SER_sans_tons": 0.2051,
+   "n": 2348
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "title": "fongbe-meta",
+  "id": "josheren/fongbe-meta",
+  "licenses": [
+    {
+      "name": "other"
+    }
+  ],
+  "description": "Frugal Tonal ASR for Fongbe — CSV de la compétition et scripts officiels (syllabify, normalize, score, measure_frugality). Données confidentielles : dataset privé, usage limité à la compétition."
+}

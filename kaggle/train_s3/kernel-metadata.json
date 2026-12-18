@@ -1,0 +1,19 @@
+{
+  "id": "josheren/fongbe-train-s3",
+  "title": "fongbe-train-s3",
+  "code_file": "train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "josheren/fongbe-meta"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "josheren/fongbe-train-s2"
+  ],
+  "model_sources": []
+}
